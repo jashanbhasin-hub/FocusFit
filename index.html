@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FocusFit</title>
+<script src="https://accounts.google.com/gsi/client" async></script><link rel="stylesheet" href="style.css"></head><body>
+<div id="bg" aria-hidden="true"></div>
+<section id="auth" class="card">
+ <h1>Focus<b>Fit</b></h1><p>Study smarter. Move more.</p>
+ <input id="name" placeholder="Your name (new account)"><input id="email" type="email" placeholder="Email"><input id="pass" type="password" placeholder="Password (6+ characters)">
+ <button id="login" class="main">Log in</button><button id="signup">Create account</button>
+ <div id="google"></div><small id="msg">Accounts are saved in this browser only.</small>
+</section>
+<div id="app" hidden>
+ <header><h1>Focus<b>Fit</b></h1><span id="hello"></span><button id="profileBtn">My profile</button><button id="logout">Log out</button></header>
+ <main>
+  <section class="card">
+   <div class="row"><input id="subject" placeholder="Subject, e.g. Data Structures"><input id="topic" placeholder="Topic, e.g. Linked lists"></div>
+   <div class="row"><button data-mode="study" class="main">Study mode</button><button data-mode="exercise">Exercise mode</button></div>
+   <div id="view"><video id="video" playsinline muted></video><canvas id="dots"></canvas><div id="banner">Press Start to turn on the camera</div></div>
+   <div class="row"><button id="start" class="main">Start</button><button id="calib">Calibrate posture</button><button id="test">Test break (20s)</button></div>
+  </section>
+  <aside>
+   <div class="card" id="stats"></div>
+   <div class="card"><h3>My progress</h3><p id="summary"></p><div id="badges"></div><div class="row"><button id="share" class="main">Share card</button><button id="download">Download</button><button id="whatsapp">WhatsApp text</button></div></div>
+   <div class="card"><h3>My sessions</h3><div id="history"></div></div>
+   <details class="card"><summary>Help and limits</summary><p>Study: sit facing the camera and press Calibrate while sitting upright. Exercise: stand side-on with your whole body visible.</p><p>Poor light, glasses glare, loose clothes or hidden limbs cause mistakes. This is not medical or coaching advice. Video is processed in your browser and never saved or uploaded. Keep this tab visible.</p></details>
+  </aside>
+ </main>
+</div>
+<dialog id="notice"><h3>Before you start</h3><ul>
+<li><b>We do not save, upload or share your camera pictures or video.</b> They are processed on your device.</li>
+<li>Your account and session numbers stay in this browser. Do not use a real password.</li>
+<li>The page downloads its detection tools from Google and jsDelivr.</li>
+<li>Your progress card contains no camera pictures. It is shared only if you choose.</li>
+<li>Readings can be wrong. This is not medical or exercise advice. Stop if you feel pain.</li>
+<li>Make sure others in view are happy to be on camera.</li></ul>
+<form method="dialog"><button class="main">I understand</button></form></dialog>
+<dialog id="profile"><h3>My profile</h3><input id="pname" placeholder="Display name"><input id="goal" placeholder="My goal"><p>Avatar</p><div id="avatars"></div><p>Theme colour <input id="color" type="color"></p><div class="row"><button id="save" class="main">Save</button><button id="remove">Delete account</button></div></dialog>
+<script type="module" src="app.js"></script></body></html>
