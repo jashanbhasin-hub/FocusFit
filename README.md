@@ -23,3 +23,6 @@ Double-click `start.bat` (needs Python and internet) and keep that window open.
 
 ## Privacy and limits
 Camera video is processed on your device and is not saved or uploaded. Accounts are stored only in your browser and are not secure logins. Detection is approximate and is not medical or exercise advice.
+
+## How I built it
+I designed the features, tested them with real use and built this with AI assistance.
